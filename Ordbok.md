@@ -9,7 +9,7 @@ Her er ordboken for io.js oversetting fra engelsk til norsk. Meningen er at vi s
 | working group(s)    | arbeidsgruppe(r) |
 | core team           | kjernemedlemmer |
 | community           | iojs-felleskapet |
-| open governance structure | åpen styringsstruktur |
+| open governance structure | åpen styringsmodell |
 | code of conduct     | retningslinjer for oppførsel |
 
 ## GIT/GitHub
